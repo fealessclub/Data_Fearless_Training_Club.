@@ -1,0 +1,255 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background:
+        linear-gradient(rgba(15, 23, 42, 0.55),
+                        rgba(15, 23, 42, 0.55)),
+        url("img/foto.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+.header-utama {
+    background: linear-gradient(110deg, #2450df, #e52dbb);
+    display: grid;
+    grid-template-columns: 100px 1fr 100px;
+    align-items: center;
+    padding: 25px 35px;
+    text-align: center;
+}
+
+/* NAVIGASI 3 TABEL */
+.menu-tabel {
+    display: flex;
+    gap: 10px;
+    padding: 18px 25px;
+    background: white;
+    flex-wrap: wrap;
+}
+
+.menu-tabel button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    background: #e2e8f0;
+    color: #334155;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-tabel button:hover {
+    background: #cbd5e1;
+}
+
+.menu-tabel button.tombol-aktif {
+    background: linear-gradient(110deg, #2450df, #e52dbb);
+    color: white;
+}
+
+/* KONTEN TABEL */
+.konten-tabel {
+    width: 100%;
+}
+
+/* JUDUL TABEL */
+.konten-tabel .top-bar h2 {
+    color: #334155;
+}
+
+/* RESPONSIVE NAVIGASI */
+@media (max-width: 600px) {
+    .menu-tabel {
+        padding: 12px;
+        gap: 6px;
+    }
+
+    .menu-tabel button {
+        flex: 1;
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+}
+
+
+.logo-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-header img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.judul-header h1 {
+    color: white;
+    font-size: 34px;
+    margin: 0 0 8px;
+}
+
+.judul-header p {
+    color: white;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    .header-utama {
+        grid-template-columns: 55px 1fr 55px;
+        padding: 20px 10px;
+    }
+
+    .logo-header img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .judul-header h1 {
+        font-size: 18px;
+    }
+
+    .judul-header p {
+        font-size: 11px;
+    }
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #dbeafe;
+}
+
+.content {
+    background: rgb(255, 255, 255);
+    padding: 25px;
+    border-radius: 0 0 10px 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 15px;
+}
+
+.top-bar h2 {
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+.top-bar p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.search input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+.search input:focus {
+    border-color: #2563eb;
+}
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1100px;
+}
+
+thead {
+    background: linear-gradient(135deg, #1d4ed8, #f838bf);
+    color: white;
+}
+
+th, td {
+    padding: 14px 12px;
+    text-align: center;
+    border: 1px solid #dbe2ea;
+    font-size: 13px;
+}
+
+th {
+    white-space: nowrap;
+}
+
+/* Background gambar tabel */
+.table-container table {
+    background-image: url("img/foto.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.table-container tbody tr {
+    background-color: rgba(255, 255, 255, 0.781);
+}
+
+.table-container tbody tr:nth-child(even) {
+    background-color: rgba(241, 245, 249, 0.786);
+}
+
+.table-container tbody tr:hover {
+    background-color: rgba(219, 234, 254, 0.85);
+}
+
+td:nth-child(2) {
+    text-align: left;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+
+    .top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+}

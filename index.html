@@ -1,0 +1,1108 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rekap Nilai Bulanan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header-utama">
+        <div class="logo-header">
+          <img src="img/Lambang Patriot Muda.png" alt="Logo Kiri" />
+        </div>
+
+        <div class="judul-header">
+          <h1>REKAP NILAI BULANAN</h1>
+          <p>Informasi Hasil Latihan Bulanan</p>
+        </div>
+
+        <div class="logo-header">
+          <img src="img/Monogram FTC.png" alt="Logo Kanan" />
+        </div>
+      </header>
+
+      <div class="menu-tabel">
+        <button class="tombol-aktif" onclick="tampilkanTabel('Reguler', this)">
+          Reguler
+        </button>
+
+        <button onclick="tampilkanTabel('semi-private', this)">
+          Semi Private
+        </button>
+
+        <button onclick="tampilkanTabel('patriot-muda', this)">
+          Patriot Muda
+        </button>
+      </div>
+
+
+<div class="content">
+
+  <!-- TABEL 1: DATA REGULER -->
+  <section id="Reguler" class="konten-tabel">
+
+    <div class="top-bar">
+      <div>
+        <h2>Daftar Nama Anggota Fearless Reguler</h2>
+        <p>Data hasil pengukuran kemampuan fisik</p>
+      </div>
+    </div>
+
+    <div class="search">
+      <input
+        type="text"
+        id="cari"
+        placeholder="Cari nama anggota Reguler..."
+        onkeyup="cariAnggota()"/>
+    </div>
+
+    <div class="table-container">
+      <table id="tabelReguler">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Nama</th>
+            <th>Berat Badan</th>
+            <th>5 Kilometer</th>
+            <th>10 Kilometer</th>
+            <th>Waktu 12 Menit</th>
+            <th>Shuttle Run</th>
+            <th>Push Up</th>
+            <th>Sit Up</th>
+            <th>Pull Up / Chinning</th>
+            <th>Waktu Renang</th>
+            <th>Nilai Akhir</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Bara</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Jeko</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Rendy</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Pragos</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Davin</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Yordi</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Fatih</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>Laksamana</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>Dimas</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>Irdi</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>11</td>
+            <td>Zaki</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td>Reyhan</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>13</td>
+            <td>Nazhif</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>14</td>
+            <td>Satuhu</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>15</td>
+            <td>Andra</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>16</td>
+            <td>Bian</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>17</td>
+            <td>Obama</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>18</td>
+            <td>Ridho</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>19</td>
+            <td>Yusuf</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>20</td>
+            <td>Hatta</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>21</td>
+            <td>Rafa</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>22</td>
+            <td>Cris</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>23</td>
+            <td>Faras</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>24</td>
+            <td>Naura</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>25</td>
+            <td>Ula</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>26</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>27</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>28</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>29</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>30</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>31</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>32</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>33</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>34</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>35</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>36</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>37</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>38</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>39</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>40</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>41</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>42</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>43</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>44</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>45</td>
+            <td></td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </section>
+
+
+  <!-- TABEL 2: REKAP BULANAN -->
+  <section id="semi-private" class="konten-tabel" style="display:none">
+
+    <div class="top-bar">
+      <div>
+        <h2>Daftar Nama Anggota Fearless Semi Private</h2>
+        <p>Data hasil pengukuran kemampuan fisik</p>
+      </div>
+    </div>
+
+    <div class="search">
+      <input
+        type="text"
+        id="cari1"
+        placeholder="Cari nama anggota semi private..."
+        onkeyup="cariSemiPrivate()"/>
+    </div>
+
+    <div class="table-container">
+      <table id="tabelsemi-private">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Nama</th>
+            <th>Berat Badan</th>
+            <th>5 Kilometer</th>
+            <th>10 Kilometer</th>
+            <th>Waktu 12 Menit</th>
+            <th>Shuttle Run</th>
+            <th>Push Up</th>
+            <th>Sit Up</th>
+            <th>Pull Up / Chinning</th>
+            <th>Waktu Renang</th>
+            <th>Nilai Akhir</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Aldi</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Sakti</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0 m</td>
+            <td>00,0 detik</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>00:00</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Zaidi</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0 m</td>
+            <td>00,0 detik</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>00:00</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Dewa</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Redy</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Reihan</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Dian</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+        </tbody>
+
+      </table>
+    </div>
+
+  </section>
+
+
+  <!-- TABEL 3: PERINGKAT ATLET -->
+  <section id="patriot-muda" class="konten-tabel" style="display:none">
+
+    <div class="top-bar">
+      <div>
+        <h2>Daftar Nama Anggota Fearless Patriot Muda</h2>
+        <p>Data hasil pengukuran kemampuan fisik</p>
+      </div>
+    </div>
+
+    <div class="search">
+      <input
+        type="text"
+        id="cari2"
+        placeholder="Cari nama anggota patriot muda..."
+        onkeyup="cariPatriotMuda()"/>
+    </div>
+
+    <div class="table-container">
+      <table id="tabelpatriot-muda">
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Nama</th>
+            <th>Berat Badan</th>
+            <th>5 Kilometer</th>
+            <th>10 Kilometer</th>
+            <th>Waktu 12 Menit</th>
+            <th>Shuttle Run</th>
+            <th>Push Up</th>
+            <th>Sit Up</th>
+            <th>Pull Up / Chinning</th>
+            <th>Waktu Renang</th>
+            <th>Nilai Akhir</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Dayat</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0.000 m</td>
+            <td>00,0 detik</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00</td>
+            <td>00:00</td>
+            <td>00,00</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Ramos</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0 m</td>
+            <td>00,0 detik</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>00:00</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Farel</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0 m</td>
+            <td>00,0 detik</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>00:00</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>Sekar</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0 m</td>
+            <td>00,0 detik</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>00:00</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>Vero</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0 m</td>
+            <td>00,0 detik</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>00:00</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Nanda</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0 m</td>
+            <td>00,0 detik</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>00:00</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Febri</td>
+            <td>0 kg</td>
+            <td>00:00</td>
+            <td>00:00</td>
+            <td>0 m</td>
+            <td>00,0 detik</td>
+            <td>0</td>
+            <td>0</td>
+            <td>0</td>
+            <td>00:00</td>
+            <td>0</td>
+          </tr>
+        </tbody>
+
+      </table>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>&copy; Fearless 2027</p>
+  </footer>
+
+</div>
+
+        <footer>
+          <p>&copy; fearless 2027</p>
+        </footer>
+      </div>
+    </div>
+
+    <script>
+
+function tampilkanTabel(id, tombol) {
+
+    // Sembunyikan semua tabel
+    let semuaTabel = document.querySelectorAll(".konten-tabel");
+
+    semuaTabel.forEach(function(tabel) {
+        tabel.style.display = "none";
+    });
+
+    // Tampilkan tabel yang dipilih
+    document.getElementById(id).style.display = "block";
+
+    // Atur tombol aktif
+    let semuaTombol = document.querySelectorAll(".menu-tabel button");
+
+    semuaTombol.forEach(function(btn) {
+        btn.classList.remove("tombol-aktif");
+    });
+
+    tombol.classList.add("tombol-aktif");
+}
+
+
+// Fungsi pencarian
+function cariAnggota() {
+
+    let input = document.getElementById("cari");
+    let filter = input.value.toLowerCase();
+
+    let tabel = document.getElementById("tabelReguler");
+    let baris = tabel.getElementsByTagName("tr");
+
+    for (let i = 1; i < baris.length; i++) {
+
+        let nama = baris[i].getElementsByTagName("td")[1];
+
+        if (nama) {
+            let teks = nama.textContent.toLowerCase();
+
+            baris[i].style.display =
+                teks.includes(filter) ? "" : "none";
+        }
+    }
+}
+
+function cariSemiPrivate() {
+
+    let input = document.getElementById("cari1");
+    let filter = input.value.toLowerCase();
+
+    let tabel = document.getElementById("tabelsemi-private");
+    let baris = tabel.getElementsByTagName("tr");
+
+    for (let i = 1; i < baris.length; i++) {
+
+        let nama = baris[i].getElementsByTagName("td")[1];
+
+        if (nama) {
+            let teks = nama.textContent.toLowerCase();
+
+            baris[i].style.display =
+                teks.includes(filter) ? "" : "none";
+        }
+    }
+}
+
+function cariPatriotMuda() {
+
+    let input = document.getElementById("cari2");
+    let filter = input.value.toLowerCase();
+
+    let tabel = document.getElementById("tabelpatriot-muda");
+    let baris = tabel.getElementsByTagName("tr");
+
+    for (let i = 1; i < baris.length; i++) {
+
+        let nama = baris[i].getElementsByTagName("td")[1];
+
+        if (nama) {
+            let teks = nama.textContent.toLowerCase();
+
+            baris[i].style.display =
+                teks.includes(filter) ? "" : "none";
+        }
+    }
+}
+
+</script>
+  </body>
+</html>
