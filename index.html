@@ -1102,7 +1102,78 @@ function cariPatriotMuda() {
         }
     }
 }
+// ===================================
+// SISTEM PERANKINGAN OTOMATIS
+// ===================================
 
+function urutkanRanking(idTabel) {
+
+    let tabel = document.getElementById(idTabel);
+    let tbody = tabel.querySelector("tbody");
+
+    // Ambil semua baris anggota
+    let baris = Array.from(tbody.querySelectorAll("tr"));
+
+    // Urutkan berdasarkan Nilai Akhir
+    baris.sort(function(a, b) {
+
+        let nilaiA = a.cells[11].textContent
+            .replace(",", ".")
+            .replace(/[^\d.-]/g, "");
+
+        let nilaiB = b.cells[11].textContent
+            .replace(",", ".")
+            .replace(/[^\d.-]/g, "");
+
+        nilaiA = parseFloat(nilaiA) || 0;
+        nilaiB = parseFloat(nilaiB) || 0;
+
+        // Nama kosong ditempatkan paling bawah
+        let namaA = a.cells[1].textContent.trim();
+        let namaB = b.cells[1].textContent.trim();
+
+        if (!namaA) return 1;
+        if (!namaB) return -1;
+
+        // Nilai tertinggi berada di urutan pertama
+        return nilaiB - nilaiA;
+
+    });
+
+    // Masukkan kembali baris yang sudah diurutkan
+    baris.forEach(function(row, index) {
+
+        tbody.appendChild(row);
+
+        // Perbarui nomor ranking
+        row.cells[0].textContent = index + 1;
+
+    });
+
+}
+
+
+// ===================================
+// JALANKAN RANKING SEMUA KATEGORI
+// ===================================
+
+function rankingSemuaTabel() {
+
+    urutkanRanking("tabelReguler");
+
+    urutkanRanking("tabelsemi-private");
+
+    urutkanRanking("tabelpatriot-muda");
+
+}
+
+
+// Jalankan ketika halaman selesai dimuat
+window.addEventListener("DOMContentLoaded", function() {
+
+    rankingSemuaTabel();
+
+});
 </script>
   </body>
 </html>
